@@ -1,0 +1,819 @@
+{
+  "test-user": {
+    "sessions": [
+      {
+        "timestamp": "2025-10-10T08:17:10.617383",
+        "course_id": "1",
+        "lesson_id": "1",
+        "duration_minutes": 30,
+        "completion_percentage": 85.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 31.16666666666667
+      }
+    ],
+    "performance_metrics": {
+      "total_study_time_hours": 0.5,
+      "average_completion_rate": 85.0,
+      "learning_efficiency": 31.2,
+      "learning_speed_lessons_per_hour": 2.0,
+      "consistency_score": 0.0,
+      "total_sessions": 1,
+      "recent_sessions_count": 1
+    },
+    "learning_pace": {
+      "weekly_pace": {
+        "sessions_count": 1,
+        "total_time_hours": 0.5,
+        "avg_session_duration": 30.0
+      },
+      "monthly_pace": {
+        "sessions_count": 1,
+        "total_time_hours": 0.5,
+        "avg_session_duration": 30.0
+      },
+      "pace_trend": "insufficient_data"
+    },
+    "skill_progression": {
+      "1": {
+        "total_time": 0,
+        "completion_rate": 42.5,
+        "sessions_count": 1,
+        "skill_level": 1
+      }
+    },
+    "time_analytics": {
+      "peak_learning_hour": 8,
+      "peak_learning_day": "Friday",
+      "hourly_distribution": {
+        "8": 1
+      },
+      "daily_distribution": {
+        "Friday": 1
+      },
+      "learning_streak_days": 1
+    }
+  },
+  "anonymous": {
+    "sessions": [
+      {
+        "timestamp": "2025-11-06T11:00:42.839892",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T11:02:56.427061",
+        "course_id": "programming-qa",
+        "lesson_id": "question",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T11:03:52.457575",
+        "course_id": "programming-qa",
+        "lesson_id": "question",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T11:03:59.281131",
+        "course_id": "programming-qa",
+        "lesson_id": "question",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T12:08:03.302492",
+        "course_id": "programming-qa",
+        "lesson_id": "concept",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T12:36:03.225354",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:07:47.051559",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:10:40.785481",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:10:44.038792",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:10:47.504294",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:10:50.570080",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:11:06.902030",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:11:26.040966",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:11:57.443036",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:12:00.108706",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:12:09.435942",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:12:15.396673",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:12:25.591085",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:12:29.812065",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T13:50:19.391747",
+        "course_id": "programming-qa",
+        "lesson_id": "code_review",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T14:32:30.050313",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T14:34:02.504205",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T14:34:07.494489",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T14:34:11.695844",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T14:50:40.939980",
+        "course_id": "programming-qa",
+        "lesson_id": "question",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T14:53:01.331208",
+        "course_id": "programming-qa",
+        "lesson_id": "concept",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-06T18:41:44.696756",
+        "course_id": "programming-qa",
+        "lesson_id": "code_review",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:29:48.144227",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:30:29.430653",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:30:42.876658",
+        "course_id": "codemate-tutor",
+        "lesson_id": "fastapi",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:30:46.301982",
+        "course_id": "codemate-tutor",
+        "lesson_id": "fastapi",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:30:51.236818",
+        "course_id": "codemate-tutor",
+        "lesson_id": "fastapi",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:31:07.757603",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "advanced",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:31:13.511781",
+        "course_id": "codemate-tutor",
+        "lesson_id": "microservices",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "advanced",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:31:16.518168",
+        "course_id": "codemate-tutor",
+        "lesson_id": "microservices",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "advanced",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:31:31.579618",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:31:44.871207",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:32:38.853452",
+        "course_id": "programming-qa",
+        "lesson_id": "question",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-10T08:33:03.507481",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-11T00:13:38.279937",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-11T00:13:54.803813",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-11T00:14:09.057137",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-11T00:14:19.094998",
+        "course_id": "codemate-tutor",
+        "lesson_id": "context",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-11T00:15:06.339067",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "advanced",
+        "efficiency_score": 0.0
+      }
+    ],
+    "performance_metrics": {
+      "total_study_time_hours": 0.5,
+      "average_completion_rate": 0.0,
+      "learning_efficiency": 0.0,
+      "learning_speed_lessons_per_hour": 60.0,
+      "consistency_score": 20.0,
+      "total_sessions": 44,
+      "recent_sessions_count": 30
+    },
+    "learning_pace": {
+      "weekly_pace": {
+        "sessions_count": 44,
+        "total_time_hours": 0.73,
+        "avg_session_duration": 1.0
+      },
+      "monthly_pace": {
+        "sessions_count": 44,
+        "total_time_hours": 0.73,
+        "avg_session_duration": 1.0
+      },
+      "pace_trend": "insufficient_data"
+    },
+    "skill_progression": {
+      "codemate-tutor": {
+        "total_time": 0,
+        "completion_rate": 0.0,
+        "sessions_count": 35,
+        "skill_level": 1
+      },
+      "programming-qa": {
+        "total_time": 0,
+        "completion_rate": 0.0,
+        "sessions_count": 9,
+        "skill_level": 1
+      }
+    },
+    "time_analytics": {
+      "peak_learning_hour": 13,
+      "peak_learning_day": "Thursday",
+      "hourly_distribution": {
+        "11": 4,
+        "12": 2,
+        "13": 14,
+        "14": 6,
+        "18": 1,
+        "8": 12,
+        "0": 5
+      },
+      "daily_distribution": {
+        "Thursday": 27,
+        "Monday": 12,
+        "Tuesday": 5
+      },
+      "learning_streak_days": 2
+    }
+  },
+  "me": {
+    "sessions": [
+      {
+        "timestamp": "2025-11-12T00:29:37.379726",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T00:31:45.308569",
+        "course_id": "codemate-tutor",
+        "lesson_id": "variables",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T00:31:47.864554",
+        "course_id": "codemate-tutor",
+        "lesson_id": "variables",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T00:31:50.354001",
+        "course_id": "codemate-tutor",
+        "lesson_id": "variables",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T00:36:48.814371",
+        "course_id": "programming-qa",
+        "lesson_id": "concept",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T00:56:51.677158",
+        "course_id": "codemate-tutor",
+        "lesson_id": "variables",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T00:57:18.296247",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T00:57:22.603539",
+        "course_id": "codemate-tutor",
+        "lesson_id": "variables",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T00:57:24.497513",
+        "course_id": "codemate-tutor",
+        "lesson_id": "variables",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:08:01.193437",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:08:05.432079",
+        "course_id": "codemate-tutor",
+        "lesson_id": "variables",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:17:41.796163",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:18:05.299947",
+        "course_id": "codemate-tutor",
+        "lesson_id": "components",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:18:07.159628",
+        "course_id": "codemate-tutor",
+        "lesson_id": "components",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:31:42.082409",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:31:46.328023",
+        "course_id": "codemate-tutor",
+        "lesson_id": "components",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:36:36.672596",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:46:00.086828",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:52:16.420671",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:53:19.652919",
+        "course_id": "codemate-tutor",
+        "lesson_id": "context",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T01:53:38.947457",
+        "course_id": "codemate-tutor",
+        "lesson_id": "context",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "intermediate",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T02:00:09.867546",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T02:01:25.647825",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "advanced",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T02:02:20.121629",
+        "course_id": "codemate-tutor",
+        "lesson_id": "microservices",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "advanced",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T02:02:48.220841",
+        "course_id": "codemate-tutor",
+        "lesson_id": "microservices",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "advanced",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-12T02:35:53.064721",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-14T07:45:46.618635",
+        "course_id": "programming-qa",
+        "lesson_id": "question",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      },
+      {
+        "timestamp": "2025-11-14T08:03:17.833743",
+        "course_id": "codemate-tutor",
+        "lesson_id": "chat",
+        "duration_minutes": 1,
+        "completion_percentage": 0.0,
+        "difficulty_level": "beginner",
+        "efficiency_score": 0.0
+      }
+    ],
+    "performance_metrics": {
+      "total_study_time_hours": 0.47,
+      "average_completion_rate": 0.0,
+      "learning_efficiency": 0.0,
+      "learning_speed_lessons_per_hour": 60.0,
+      "consistency_score": 11.7,
+      "total_sessions": 28,
+      "recent_sessions_count": 28
+    },
+    "learning_pace": {
+      "weekly_pace": {
+        "sessions_count": 28,
+        "total_time_hours": 0.47,
+        "avg_session_duration": 1.0
+      },
+      "monthly_pace": {
+        "sessions_count": 28,
+        "total_time_hours": 0.47,
+        "avg_session_duration": 1.0
+      },
+      "pace_trend": "insufficient_data"
+    },
+    "skill_progression": {
+      "codemate-tutor": {
+        "total_time": 0,
+        "completion_rate": 0.0,
+        "sessions_count": 26,
+        "skill_level": 1
+      },
+      "programming-qa": {
+        "total_time": 0,
+        "completion_rate": 0.0,
+        "sessions_count": 2,
+        "skill_level": 1
+      }
+    },
+    "time_analytics": {
+      "peak_learning_hour": 1,
+      "peak_learning_day": "Wednesday",
+      "hourly_distribution": {
+        "0": 9,
+        "1": 12,
+        "2": 5,
+        "7": 1,
+        "8": 1
+      },
+      "daily_distribution": {
+        "Wednesday": 26,
+        "Friday": 2
+      },
+      "learning_streak_days": 1
+    }
+  }
+}

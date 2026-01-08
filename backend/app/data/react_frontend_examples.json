@@ -1,0 +1,28 @@
+[
+  {
+    "id": "react_hooks_1",
+    "title": "useState Hook - Form Management",
+    "description": "Complete form handling with useState hook",
+    "difficulty": "beginner",
+    "topic": "react_hooks",
+    "category": "frontend",
+    "code": "import React, { useState } from 'react';\n\nfunction ContactForm() {\n  const [formData, setFormData] = useState({\n    name: '',\n    email: '',\n    message: ''\n  });\n  const [errors, setErrors] = useState({});\n  const [isSubmitting, setIsSubmitting] = useState(false);\n\n  const handleChange = (e) => {\n    const { name, value } = e.target;\n    setFormData(prev => ({\n      ...prev,\n      [name]: value\n    }));\n    \n    // Clear error when user starts typing\n    if (errors[name]) {\n      setErrors(prev => ({\n        ...prev,\n        [name]: ''\n      }));\n    }\n  };\n\n  const validateForm = () => {\n    const newErrors = {};\n    \n    if (!formData.name.trim()) {\n      newErrors.name = 'Name is required';\n    }\n    \n    if (!formData.email.trim()) {\n      newErrors.email = 'Email is required';\n    } else if (!/\\S+@\\S+\\.\\S+/.test(formData.email)) {\n      newErrors.email = 'Email is invalid';\n    }\n    \n    if (!formData.message.trim()) {\n      newErrors.message = 'Message is required';\n    }\n    \n    setErrors(newErrors);\n    return Object.keys(newErrors).length === 0;\n  };\n\n  const handleSubmit = async (e) => {\n    e.preventDefault();\n    \n    if (!validateForm()) return;\n    \n    setIsSubmitting(true);\n    try {\n      const response = await fetch('/api/contact', {\n        method: 'POST',\n        headers: { 'Content-Type': 'application/json' },\n        body: JSON.stringify(formData)\n      });\n      \n      if (response.ok) {\n        alert('Message sent successfully!');\n        setFormData({ name: '', email: '', message: '' });\n      }\n    } catch (error) {\n      alert('Error sending message');\n    } finally {\n      setIsSubmitting(false);\n    }\n  };\n\n  return (\n    <form onSubmit={handleSubmit} className=\"max-w-md mx-auto\">\n      <div className=\"mb-4\">\n        <label htmlFor=\"name\" className=\"block text-sm font-medium mb-1\">\n          Name\n        </label>\n        <input\n          type=\"text\"\n          id=\"name\"\n          name=\"name\"\n          value={formData.name}\n          onChange={handleChange}\n          className=\"w-full px-3 py-2 border rounded-md\"\n        />\n        {errors.name && <p className=\"text-red-500 text-sm mt-1\">{errors.name}</p>}\n      </div>\n      \n      <div className=\"mb-4\">\n        <label htmlFor=\"email\" className=\"block text-sm font-medium mb-1\">\n          Email\n        </label>\n        <input\n          type=\"email\"\n          id=\"email\"\n          name=\"email\"\n          value={formData.email}\n          onChange={handleChange}\n          className=\"w-full px-3 py-2 border rounded-md\"\n        />\n        {errors.email && <p className=\"text-red-500 text-sm mt-1\">{errors.email}</p>}\n      </div>\n      \n      <div className=\"mb-4\">\n        <label htmlFor=\"message\" className=\"block text-sm font-medium mb-1\">\n          Message\n        </label>\n        <textarea\n          id=\"message\"\n          name=\"message\"\n          value={formData.message}\n          onChange={handleChange}\n          rows=\"4\"\n          className=\"w-full px-3 py-2 border rounded-md\"\n        />\n        {errors.message && <p className=\"text-red-500 text-sm mt-1\">{errors.message}</p>}\n      </div>\n      \n      <button\n        type=\"submit\"\n        disabled={isSubmitting}\n        className=\"w-full bg-blue-500 text-white py-2 px-4 rounded-md hover:bg-blue-600 disabled:opacity-50\"\n      >\n        {isSubmitting ? 'Sending...' : 'Send Message'}\n      </button>\n    </form>\n  );\n}\n\nexport default ContactForm;",
+    "explanation": "This example shows complete form management with useState, including validation, error handling, and API integration.",
+    "concepts": [
+      "useState",
+      "Form Handling",
+      "Validation",
+      "API Integration"
+    ],
+    "use_cases": [
+      "Contact Forms",
+      "User Registration",
+      "Data Collection"
+    ],
+    "related_topics": [
+      "useEffect",
+      "Custom Hooks",
+      "Form Libraries"
+    ]
+  }
+]

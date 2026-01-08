@@ -1,0 +1,280 @@
+{
+  "courses": {
+    "1": {
+      "id": "1",
+      "title": "JavaScript Fundamentals",
+      "lessons": [
+        {
+          "id": "js-1",
+          "title": "Introduction to JavaScript",
+          "duration": "15 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Learn what JavaScript is and how it works in web development"
+        },
+        {
+          "id": "js-2",
+          "title": "Variables and Data Types",
+          "duration": "20 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Understanding variables, strings, numbers, and booleans"
+        },
+        {
+          "id": "js-3",
+          "title": "Functions and Scope",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Creating and using functions, understanding scope"
+        },
+        {
+          "id": "js-4",
+          "title": "DOM Manipulation",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Working with the Document Object Model"
+        },
+        {
+          "id": "js-5",
+          "title": "Event Handling",
+          "duration": "20 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Handling user interactions and events"
+        },
+        {
+          "id": "js-6",
+          "title": "Arrays and Loops",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Working with arrays and different types of loops"
+        },
+        {
+          "id": "js-7",
+          "title": "Objects and Methods",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Creating and using objects in JavaScript"
+        },
+        {
+          "id": "js-8",
+          "title": "Async Programming",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Promises, async/await, and asynchronous programming"
+        },
+        {
+          "id": "js-9",
+          "title": "Error Handling",
+          "duration": "15 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Try-catch blocks and error handling best practices"
+        },
+        {
+          "id": "js-10",
+          "title": "ES6+ Features",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Arrow functions, destructuring, template literals"
+        },
+        {
+          "id": "js-11",
+          "title": "Modules and Imports",
+          "duration": "20 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "ES6 modules and import/export syntax"
+        },
+        {
+          "id": "js-12",
+          "title": "Closures and Higher-Order Functions",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Advanced JavaScript concepts"
+        },
+        {
+          "id": "js-13",
+          "title": "API Integration",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Fetching data from APIs with JavaScript"
+        },
+        {
+          "id": "js-14",
+          "title": "Local Storage",
+          "duration": "15 minutes",
+          "type": "video",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Storing data in the browser"
+        },
+        {
+          "id": "js-15",
+          "title": "Final Project",
+          "duration": "45 minutes",
+          "type": "project",
+          "video_id": "PkZNo7MFNFg",
+          "description": "Build a complete JavaScript application"
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "React Native Basics",
+      "lessons": [
+        {
+          "id": "rn-1",
+          "title": "Introduction to React Native",
+          "duration": "20 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "What is React Native and how it works"
+        },
+        {
+          "id": "rn-2",
+          "title": "Setting Up Development Environment",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Installing React Native CLI and tools"
+        },
+        {
+          "id": "rn-3",
+          "title": "Your First React Native App",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Creating and running your first app"
+        },
+        {
+          "id": "rn-4",
+          "title": "Components and JSX",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Understanding React Native components"
+        },
+        {
+          "id": "rn-5",
+          "title": "Styling and Layout",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Styling components with StyleSheet"
+        },
+        {
+          "id": "rn-6",
+          "title": "Navigation",
+          "duration": "35 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "React Navigation for screen transitions"
+        },
+        {
+          "id": "rn-7",
+          "title": "State Management",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "useState and useEffect hooks"
+        },
+        {
+          "id": "rn-8",
+          "title": "Lists and ScrollView",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Displaying lists of data"
+        },
+        {
+          "id": "rn-9",
+          "title": "Forms and Input",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "TextInput and form handling"
+        },
+        {
+          "id": "rn-10",
+          "title": "Images and Media",
+          "duration": "20 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Working with images and media"
+        },
+        {
+          "id": "rn-11",
+          "title": "Networking and APIs",
+          "duration": "35 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Fetching data from APIs"
+        },
+        {
+          "id": "rn-12",
+          "title": "AsyncStorage",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Local data persistence"
+        },
+        {
+          "id": "rn-13",
+          "title": "Platform Specific Code",
+          "duration": "20 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "iOS vs Android differences"
+        },
+        {
+          "id": "rn-14",
+          "title": "Debugging",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Debugging React Native apps"
+        },
+        {
+          "id": "rn-15",
+          "title": "Performance Optimization",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Making your app faster"
+        },
+        {
+          "id": "rn-16",
+          "title": "Testing",
+          "duration": "25 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Testing React Native components"
+        },
+        {
+          "id": "rn-17",
+          "title": "Building for Production",
+          "duration": "30 minutes",
+          "type": "video",
+          "video_id": "bMknfKXIFA8",
+          "description": "Building and deploying your app"
+        },
+        {
+          "id": "rn-18",
+          "title": "Final Project",
+          "duration": "60 minutes",
+          "type": "project",
+          "video_id": "bMknfKXIFA8",
+          "description": "Build a complete React Native app"
+        }
+      ]
+    }
+  }
+}

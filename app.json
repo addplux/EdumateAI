@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "EduMate AI for Coding",
+    "slug": "edumate-ai-coding",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "edumate",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "description": "Personalized AI tutor for coding education with adaptive learning and instant feedback",
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "updates": {
+      "enabled": false,
+      "checkAutomatically": "NEVER",
+      "fallbackToCacheTimeout": 0
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-web-browser",
+      "expo-video",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "apiUrl": "http://localhost:8000"
+    },
+    "env": {
+      "EXPO_PUBLIC_API_URL": "http://localhost:8000"
+    }
+  }
+}

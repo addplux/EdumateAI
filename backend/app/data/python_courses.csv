@@ -1,0 +1,24 @@
+course_id,title,description,duration,level,instructor,rating,enrollment_count,category,price,language,platform
+1,"Python for Data Science","Learn Python programming for data analysis and visualization",40,"Beginner","Dr. Sarah Johnson",4.8,15000,"Data Science",99.99,"English","Coursera"
+2,"Advanced Python Programming","Master advanced Python concepts and design patterns",60,"Advanced","Prof. Michael Chen",4.9,8500,"Programming",149.99,"English","Coursera"
+3,"Python Web Development","Build web applications with Django and Flask",50,"Intermediate","Alex Rodriguez",4.7,12000,"Web Development",129.99,"English","Coursera"
+4,"Machine Learning with Python","Implement ML algorithms using Python and scikit-learn",45,"Intermediate","Dr. Emily Watson",4.9,18000,"Machine Learning",179.99,"English","Coursera"
+5,"Python for Automation","Automate tasks and processes with Python scripting",30,"Beginner","David Kim",4.6,9500,"Automation",79.99,"English","Coursera"
+6,"Object-Oriented Python","Master OOP principles and design patterns in Python",35,"Intermediate","Lisa Thompson",4.8,11000,"Programming",119.99,"English","Coursera"
+7,"Python for Finance","Financial analysis and algorithmic trading with Python",55,"Advanced","Robert Wilson",4.9,7500,"Finance",199.99,"English","Coursera"
+8,"Python Testing and Debugging","Write robust code with testing frameworks and debugging",25,"Intermediate","Jennifer Lee",4.7,6800,"Software Engineering",89.99,"English","Coursera"
+9,"Python for Beginners","Complete introduction to Python programming",35,"Beginner","Mark Davis",4.8,25000,"Programming",49.99,"English","Coursera"
+10,"Data Structures in Python","Learn essential data structures and algorithms",40,"Intermediate","Dr. Anna Martinez",4.9,14000,"Computer Science",139.99,"English","Coursera"
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "python_fastapi_1",
+    "question": "How do I create a REST API with FastAPI?",
+    "answer": "Creating a REST API with FastAPI is straightforward and powerful. Here's a complete example:\n\n**Basic FastAPI Setup:**\n```python\nfrom fastapi import FastAPI, HTTPException\nfrom pydantic import BaseModel\nfrom typing import List, Optional\n\napp = FastAPI(title=\"My API\", version=\"1.0.0\")\n\n# Pydantic models for request/response validation\nclass Item(BaseModel):\n    name: str\n    description: Optional[str] = None\n    price: float\n    tax: Optional[float] = None\n\nclass ItemResponse(Item):\n    id: int\n\n# In-memory storage for demo\nitems_db = []\nitem_id_counter = 1\n\n# GET endpoint - retrieve all items\n@app.get(\"/items/\", response_model=List[ItemResponse])\nasync def get_items():\n    return items_db\n\n# GET endpoint - retrieve specific item\n@app.get(\"/items/{item_id}\", response_model=ItemResponse)\nasync def get_item(item_id: int):\n    item = next((i for i in items_db if i[\"id\"] == item_id), None)\n    if not item:\n        raise HTTPException(status_code=404, detail=\"Item not found\")\n    return item\n\n# POST endpoint - create new item\n@app.post(\"/items/\", response_model=ItemResponse, status_code=201)\nasync def create_item(item: Item):\n    global item_id_counter\n    new_item = {\n        \"id\": item_id_counter,\n        **item.dict()\n    }\n    items_db.append(new_item)\n    item_id_counter += 1\n    return new_item\n\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)\n```\n\n**Key Features:**\n- **Automatic API Documentation** at `/docs`\n- **Type Validation** with Pydantic models\n- **Async Support** for better performance\n- **HTTP Status Codes** for proper REST responses\n- **Error Handling** with HTTPException\n\n**Running the API:**\n```bash\npython main.py\n# Visit http://localhost:8000/docs for interactive API documentation\n```\n\nThis creates a complete CRUD API with automatic validation, documentation, and type safety!",
+    "tags": [
+      "python",
+      "fastapi",
+      "rest-api",
+      "backend",
+      "pydantic"
+    ],
+    "difficulty": "intermediate",
+    "topic": "python_backend",
+    "programming_concept": "api_development",
+    "code_examples": [
+      "from fastapi import FastAPI",
+      "@app.get('/items/')",
+      "class Item(BaseModel):",
+      "uvicorn.run(app)"
+    ],
+    "related_topics": [
+      "Flask",
+      "Django",
+      "REST",
+      "API Design"
+    ]
+  },
+  {
+    "id": "react_hooks_1",
+    "question": "What's the difference between useState and useEffect?",
+    "answer": "`useState` and `useEffect` are both React hooks, but they serve different purposes:\n\n**useState - State Management:**\n- Manages component state (data that can change)\n- Returns current state value and setter function\n- Triggers re-render when state changes\n- Used for storing data that affects the UI\n\n**useEffect - Side Effects:**\n- Handles side effects (API calls, subscriptions, DOM manipulation)\n- Runs after render\n- Can depend on state/props changes\n- Used for operations that affect things outside the component\n\n**useState Example:**\n```jsx\nfunction Counter() {\n  const [count, setCount] = useState(0);\n  const [name, setName] = useState('');\n\n  return (\n    <div>\n      <p>Count: {count}</p>\n      <button onClick={() => setCount(count + 1)}>\n        Increment\n      </button>\n      \n      <input \n        value={name}\n        onChange={(e) => setName(e.target.value)}\n        placeholder=\"Enter your name\"\n      />\n      <p>Hello, {name}!</p>\n    </div>\n  );\n}\n```\n\n**useEffect Example:**\n```jsx\nfunction UserProfile({ userId }) {\n  const [user, setUser] = useState(null);\n  const [loading, setLoading] = useState(true);\n  \n  useEffect(() => {\n    // This runs after every render\n    const fetchUser = async () => {\n      try {\n        const response = await fetch(`/api/users/${userId}`);\n        const userData = await response.json();\n        setUser(userData);\n      } catch (error) {\n        console.error('Error fetching user:', error);\n      } finally {\n        setLoading(false);\n      }\n    };\n\n    fetchUser();\n  }, [userId]); // Only run when userId changes\n  \n  if (loading) return <div>Loading...</div>;\n  if (!user) return <div>User not found</div>;\n  \n  return (\n    <div>\n      <h1>{user.name}</h1>\n      <p>{user.email}</p>\n    </div>\n  );\n}\n```\n\n**Key Differences:**\n- **useState**: For state management (synchronous)\n- **useEffect**: For side effects (can be asynchronous)\n- **useState**: Direct state updates\n- **useEffect**: Indirect effects on component\n- **useState**: Triggers re-render\n- **useEffect**: Runs after render\n\n**When to use which:**\n- Use `useState` when you need to store and update data\n- Use `useEffect` when you need to perform operations based on state/props changes\n- Often used together: `useState` for data, `useEffect` for fetching/updating that data",
+    "tags": [
+      "react",
+      "hooks",
+      "usestate",
+      "useeffect",
+      "frontend"
+    ],
+    "difficulty": "beginner",
+    "topic": "react_frontend",
+    "programming_concept": "react_hooks",
+    "code_examples": [
+      "const [count, setCount] = useState(0)",
+      "useEffect(() => { fetchData(); }, [dependency])",
+      "setCount(count + 1)",
+      "useEffect(() => {}, [])"
+    ],
+    "related_topics": [
+      "Custom Hooks",
+      "State Management",
+      "Lifecycle Methods"
+    ]
+  }
+]

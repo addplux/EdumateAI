@@ -1,0 +1,54 @@
+[
+  {
+    "id": "sample_001",
+    "question": "Solve for x: 3x + 7 = 22",
+    "difficulty": "beginner",
+    "topic": "linear_equations",
+    "solution": {
+      "steps": [
+        "Step 1: Subtract 7 from both sides",
+        "3x + 7 - 7 = 22 - 7",
+        "3x = 15",
+        "Step 2: Divide both sides by 3",
+        "3x \u00f7 3 = 15 \u00f7 3",
+        "x = 5"
+      ],
+      "answer": "x = 5",
+      "explanation": "To solve linear equations, use inverse operations to isolate the variable."
+    }
+  },
+  {
+    "id": "sample_002",
+    "question": "Find the area of a rectangle with length 10 cm and width 6 cm",
+    "difficulty": "beginner",
+    "topic": "geometry",
+    "solution": {
+      "steps": [
+        "Step 1: Identify the formula",
+        "Area = length \u00d7 width",
+        "Step 2: Substitute values",
+        "Area = 10 cm \u00d7 6 cm",
+        "Step 3: Calculate",
+        "Area = 60 cm\u00b2"
+      ],
+      "answer": "60 cm\u00b2",
+      "explanation": "The area of a rectangle is found by multiplying its length and width."
+    }
+  },
+  {
+    "id": "sample_003",
+    "question": "What is 15% of 200?",
+    "difficulty": "beginner",
+    "topic": "percentages",
+    "solution": {
+      "steps": [
+        "Step 1: Convert percentage to decimal",
+        "15% = 0.15",
+        "Step 2: Multiply by the number",
+        "0.15 \u00d7 200 = 30"
+      ],
+      "answer": "30",
+      "explanation": "To find a percentage of a number, convert the percentage to a decimal and multiply."
+    }
+  }
+]

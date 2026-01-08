@@ -1,0 +1,44 @@
+[
+  {
+    "id": "python_flask_1",
+    "title": "Flask REST API with SQLAlchemy",
+    "instruction": "Create a Flask REST API with SQLAlchemy ORM for user management",
+    "code": "from flask import Flask, request, jsonify\nfrom flask_sqlalchemy import SQLAlchemy\nfrom datetime import datetime\n\napp = Flask(__name__)\napp.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///users.db'\ndb = SQLAlchemy(app)\n\nclass User(db.Model):\n    id = db.Column(db.Integer, primary_key=True)\n    username = db.Column(db.String(80), unique=True, nullable=False)\n    email = db.Column(db.String(120), unique=True, nullable=False)\n    created_at = db.Column(db.DateTime, default=datetime.utcnow)\n\n@app.route('/users', methods=['GET'])\ndef get_users():\n    users = User.query.all()\n    return jsonify([{\n        'id': user.id,\n        'username': user.username,\n        'email': user.email,\n        'created_at': user.created_at.isoformat()\n    } for user in users])\n\n@app.route('/users', methods=['POST'])\ndef create_user():\n    data = request.get_json()\n    user = User(username=data['username'], email=data['email'])\n    db.session.add(user)\n    db.session.commit()\n    return jsonify({'id': user.id, 'message': 'User created'}), 201\n\nif __name__ == '__main__':\n    with app.app_context():\n        db.create_all()\n    app.run(debug=True)",
+    "explanation": "This Flask API demonstrates RESTful endpoints, SQLAlchemy ORM, and JSON responses. Perfect for learning Python web development.",
+    "difficulty": "intermediate",
+    "topic": "python_web_development",
+    "framework": "Flask",
+    "concepts": [
+      "REST API",
+      "SQLAlchemy",
+      "JSON",
+      "HTTP Methods"
+    ],
+    "use_cases": [
+      "User Management",
+      "REST API",
+      "Database Integration"
+    ]
+  },
+  {
+    "id": "python_fastapi_1",
+    "title": "FastAPI with Pydantic Models",
+    "instruction": "Create a FastAPI application with Pydantic models for data validation",
+    "code": "from fastapi import FastAPI, HTTPException\nfrom pydantic import BaseModel, EmailStr\nfrom typing import List, Optional\nfrom datetime import datetime\n\napp = FastAPI(title=\"User Management API\", version=\"1.0.0\")\n\nclass UserBase(BaseModel):\n    username: str\n    email: EmailStr\n    full_name: Optional[str] = None\n\nclass UserCreate(UserBase):\n    password: str\n\nclass UserResponse(UserBase):\n    id: int\n    created_at: datetime\n    \n    class Config:\n        from_attributes = True\n\n# In-memory storage for demo\nusers_db = []\nuser_id_counter = 1\n\n@app.post(\"/users/\", response_model=UserResponse)\nasync def create_user(user: UserCreate):\n    global user_id_counter\n    new_user = {\n        \"id\": user_id_counter,\n        \"username\": user.username,\n        \"email\": user.email,\n        \"full_name\": user.full_name,\n        \"created_at\": datetime.now()\n    }\n    users_db.append(new_user)\n    user_id_counter += 1\n    return new_user\n\n@app.get(\"/users/\", response_model=List[UserResponse])\nasync def get_users():\n    return users_db\n\n@app.get(\"/users/{user_id}\", response_model=UserResponse)\nasync def get_user(user_id: int):\n    user = next((u for u in users_db if u[\"id\"] == user_id), None)\n    if not user:\n        raise HTTPException(status_code=404, detail=\"User not found\")\n    return user",
+    "explanation": "FastAPI with Pydantic provides automatic validation, documentation, and type safety. Modern Python web development at its best.",
+    "difficulty": "intermediate",
+    "topic": "python_web_development",
+    "framework": "FastAPI",
+    "concepts": [
+      "Pydantic",
+      "Type Hints",
+      "Automatic Validation",
+      "API Documentation"
+    ],
+    "use_cases": [
+      "Modern APIs",
+      "Data Validation",
+      "Type Safety"
+    ]
+  }
+]

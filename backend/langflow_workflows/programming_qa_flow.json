@@ -1,0 +1,75 @@
+{
+  "description": "Programming Q&A Flow for AI-powered programming assistance",
+  "name": "Programming Q&A Assistant",
+  "id": "programming-qa-flow",
+  "data": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "TextInput",
+        "position": {"x": 100, "y": 100},
+        "data": {
+          "label": "Programming Question",
+          "value": "",
+          "multiline": true,
+          "placeholder": "Ask your programming question here..."
+        }
+      },
+      {
+        "id": "system_prompt",
+        "type": "TextInput",
+        "position": {"x": 100, "y": 200},
+        "data": {
+          "label": "System Prompt",
+          "value": "You are an expert programming tutor and code reviewer. You help students understand programming concepts, debug code, explain algorithms, and provide best practices. When answering: 1. Be clear and educational 2. Provide code examples when relevant 3. Explain the reasoning behind solutions 4. Suggest improvements or alternatives 5. Ask clarifying questions if needed. Focus on helping the student learn, not just giving answers.",
+          "multiline": true
+        }
+      },
+      {
+        "id": "llm_node",
+        "type": "ChatOpenAI",
+        "position": {"x": 400, "y": 150},
+        "data": {
+          "model_name": "gpt-3.5-turbo",
+          "temperature": 0.7,
+          "max_tokens": 1000,
+          "api_key": ""
+        }
+      },
+      {
+        "id": "output_node",
+        "type": "TextOutput",
+        "position": {"x": 700, "y": 150},
+        "data": {
+          "label": "Programming Answer"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge_1",
+        "source": "input_node",
+        "target": "llm_node",
+        "sourceHandle": "text",
+        "targetHandle": "messages"
+      },
+      {
+        "id": "edge_2", 
+        "source": "system_prompt",
+        "target": "llm_node",
+        "sourceHandle": "text",
+        "targetHandle": "system_message"
+      },
+      {
+        "id": "edge_3",
+        "source": "llm_node",
+        "target": "output_node",
+        "sourceHandle": "message",
+        "targetHandle": "text"
+      }
+    ]
+  },
+  "version": "1.0.0",
+  "created_at": "2024-01-01T00:00:00Z",
+  "updated_at": "2024-01-01T00:00:00Z"
+}
